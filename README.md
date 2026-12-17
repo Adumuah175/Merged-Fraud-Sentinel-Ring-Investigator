@@ -58,4 +58,4 @@ This system handles fraud detection in two clear stages:
 ## Author
 **Clifford Adumuah** — AI Automation & AI Agent Engineer  
 * [GitHub](https://github.com/Adumuah175)
-* [LinkedIn](YOUR_LINKEDIN_PROFILE_LINK)
+* [LinkedIn](https://www.linkedin.com/in/adumuah-clifford-ds-ml-ai-automation/)
